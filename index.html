@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JP Droni - Digital Signage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <main class="signage">
+    <!-- TOP LEFT -->
+    <section class="panel panel-main">
+      <div class="top-bar">
+        <div class="logo-box">
+          <img src="logo.svg" alt="JP Droni logo" class="logo" />
+        </div>
+
+        <div class="italy-clock-box">
+          <div class="panel-label">Orario</div>
+          <div id="italy-time" class="italy-time">00:00:00</div>
+          <div id="italy-date" class="italy-date">--</div>
+        </div>
+      </div>
+
+      <div class="meeting-room-box">
+        <div class="section-title">Meeting Room</div>
+        <div class="meeting-status">
+          <p class="meeting-main">Nessun appuntamento in programma</p>
+          <p class="meeting-sub">
+            La sala riunioni è attualmente libera.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT COLUMN -->
+    <aside class="panel panel-right">
+      <section class="right-block news-block">
+        <div class="section-title small">News / Tech</div>
+        <div class="news-content">
+          <div id="news-loader" class="loading-text">Caricamento notizie...</div>
+          <article id="news-card" class="news-card hidden">
+            <div class="news-source">ANSA Tecnologia</div>
+            <h2 id="news-title" class="news-title">Titolo news</h2>
+            <p id="news-description" class="news-description">Descrizione news</p>
+            <a id="news-link" class="news-link" href="#" target="_blank" rel="noopener noreferrer">
+              Leggi di più
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="right-block social-block">
+        <div class="section-title small">Tech / Social</div>
+        <div class="social-card">
+          <div class="social-badge">Instagram</div>
+          <h3 class="social-title">@jpdronisrl</h3>
+          <p class="social-text">
+            Seguici su Instagram per vedere gli ultimi contenuti, aggiornamenti dal campo,
+            rilievi, droni e tecnologie applicate.
+          </p>
+          <a
+            class="social-link"
+            href="https://www.instagram.com/jpdronisrl/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Apri profilo Instagram
+          </a>
+        </div>
+      </section>
+    </aside>
+
+    <!-- BOTTOM LEFT -->
+    <section class="panel panel-weather">
+      <div class="section-title small">Meteo</div>
+      <div id="weather-loader" class="loading-text">Caricamento meteo...</div>
+      <div id="weather-grid" class="weather-grid hidden"></div>
+    </section>
+
+    <!-- BOTTOM RIGHT -->
+    <section class="panel panel-worldclock">
+      <div class="section-title small">World Clock</div>
+      <div class="worldclock-grid">
+        <div class="world-card">
+          <div class="world-city">Pechino</div>
+          <div id="beijing-time" class="world-time">00:00</div>
+          <div id="beijing-date" class="world-date">--</div>
+        </div>
+        <div class="world-card">
+          <div class="world-city">New York</div>
+          <div id="ny-time" class="world-time">00:00</div>
+          <div id="ny-date" class="world-date">--</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
